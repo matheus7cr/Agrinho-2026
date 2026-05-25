@@ -1,1 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Agricultura Sustentável</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
+  <header>
+    <h1>🌱 Agricultura Sustentável</h1>
+    <p>Produzindo alimentos com respeito ao meio ambiente</p>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#praticas">Práticas</a>
+    <a href="#calculadora">Calculadora de Água</a>
+  </nav>
+
+  <section id="sobre">
+    <h2>Sobre o Projeto</h2>
+    <p>
+      A agricultura sustentável busca equilibrar a produção de alimentos com a preservação ambiental,
+      reduzindo o uso de recursos naturais e promovendo práticas ecológicas.
+    </p>
+  </section>
+
+  <section id="praticas">
+    <h2>Práticas Sustentáveis</h2>
+    <ul>
+      <li>🌾 Rotação de culturas</li>
+      <li>💧 Irrigação inteligente</li>
+      <li>🌿 Uso de fertilizantes orgânicos</li>
+      <li>🐞 Controle biológico de pragas</li>
+      <li>♻️ Reutilização de resíduos agrícolas</li>
+    </ul>
+  </section>
+
+  <section id="calculadora">
+    <h2>Calculadora de Economia de Água</h2>
+    <p>Digite quantos hectares sua plantação possui:</p>
+
+    <input type="number" id="hectares" placeholder="Ex: 10" />
+    <button onclick="calcularAgua()">Calcular</button>
+
+    <p id="resultado"></p>
+  </section>
+
+  <footer>
+    <p>Projeto educativo sobre sustentabilidade 🌎</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
